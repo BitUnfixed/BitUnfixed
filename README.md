@@ -1,4 +1,4 @@
-<img width="275" height="606" alt="image" src="https://github.com/user-attachments/assets/bacfbdde-3fb0-442a-a269-95563706e750" /><div align="center">
+<div align="center">
 
 # SARANGA
 
@@ -121,4 +121,3 @@ Cybersecurity Concepts
 </a>
 
 </p>
-
