@@ -1,4 +1,4 @@
-<div align="center">
+<img width="275" height="606" alt="image" src="https://github.com/user-attachments/assets/bacfbdde-3fb0-442a-a269-95563706e750" /><div align="center">
 
 # SARANGA
 
@@ -12,12 +12,12 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=BitUnfixed&style=for-the-badge&color=00F5FF"/>
+<img src="https://komarev.com/ghpvc/?username=BitUnfixed&style=for-the-badge&color=0B3C2D"/>
 
 <br><br>
 
-![GitHub followers](https://img.shields.io/github/followers/BitUnfixed?style=for-the-badge&color=00F5FF)
-![GitHub User's stars](https://img.shields.io/github/stars/BitUnfixed?affiliations=OWNER&style=for-the-badge&color=00F5FF)
+![GitHub followers](https://img.shields.io/github/followers/BitUnfixed?style=for-the-badge&color=003366)
+![GitHub User's stars](https://img.shields.io/github/stars/BitUnfixed?affiliations=OWNER&style=for-the-badge&color=800080)
 ![Profile Status](https://img.shields.io/badge/Status-Building-blue?style=for-the-badge)
 
 </div>
