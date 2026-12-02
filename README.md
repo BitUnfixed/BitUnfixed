@@ -38,11 +38,7 @@ Currently interested in:
 - Linux
 - Open Source Technologies
 
-Always learning.
-
-Always building.
-
-Always exploring.
+EXPLORING ALL DOMAINS
 
 ---
 
@@ -66,15 +62,7 @@ Always exploring.
 # Currently Learning
 
 ```text
-Python
-
-C++
-
-Unreal Engine
-
-Artificial Intelligence
-
-Cybersecurity Concepts
+NOTHING RIGHT NOW
 ```
 
 ---
