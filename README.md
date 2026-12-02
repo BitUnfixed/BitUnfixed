@@ -2,7 +2,7 @@
 
 # SARANGA
 
-### Tech Enthusiast • Student • Future Software Engineer
+### Tech Enthusiast • Student 
 
 > Exploring technology.
 
